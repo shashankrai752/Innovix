@@ -6,7 +6,7 @@ This site is a static **React + Vite + TypeScript + Tailwind CSS** application. 
 
 ## Option 1: Publish Directly from Google AI Studio (Fastest)
 
-1. Click the **Publish** button in the top bar (or use the inline Publish button in chat).
+1. Click the **Publish** button in the top bar.
 2. Confirm the deployment details and publish to generate a live public URL.
 3. No extra environment variables are required.
 
