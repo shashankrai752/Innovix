@@ -1,0 +1,6 @@
+{
+  "name": "INNOVIX",
+  "description": "AI-integrated custom billing, GST compliance, inventory, and workflow automation software built for growing Indian MSMEs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
